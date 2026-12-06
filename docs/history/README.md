@@ -4,7 +4,7 @@
 
 This directory documents the development of the governance concepts underlying Decision Admissibility Infrastructure (DAI).
 
-The historical record distinguishes the original public conceptual architecture, the evolution of Decision Governance and Pre-Execution Admissibility, and the current conceptual relationship between AI BOS™ and ADMI™.
+The historical record distinguishes the original public conceptual architecture, the evolution of Decision Governance and Decision Admissibility, and the current conceptual relationship between AI BOS™ and ADMI™. AI BOS™ performs Decision Governance upstream of admissibility (Pre-Admissibility in the broad functional sense); ADMI™ performs Admissibility before execution. This functional distinction does not redefine technical readiness interfaces.
 
 - [Governance evolution](governance-evolution.md)
 - [Architectural timeline](architectural-timeline.md)
