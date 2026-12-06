@@ -18,7 +18,9 @@ The order of conceptual genesis is recorded as AI BOS™ → ADMI™ → DAI. Ex
 
 The subsequent governance discourse addressed decision authority, structural refusal, validity, material changes, continuity, economic consequences and the distinction between decision governance and execution admissibility.
 
-The December 2026 conceptual architecture differentiates two autonomous constitutional systems, AI BOS™ and ADMI™, integrated in DAI. This statement concerns architecture, not certified production maturity.
+The December 2026 conceptual architecture differentiates two autonomous constitutional systems, AI BOS™ and ADMI™, integrated in DAI. AI BOS™ is responsible for Decision Governance (Pre-Admissibility in the broad upstream functional sense); ADMI™ is responsible for Decision Admissibility (Admissibility), assessed before execution. The broad functional classification does not redefine specific technical readiness interfaces. This statement concerns architecture, not certified production maturity.
+
+On 6 December 2026, the public terminology was clarified to distinguish functional classification from timing relative to execution. This is a documentation correction, not a new architectural milestone or a change to the original March record.
 
 Historical rights under the previous MIT license are not retroactively revoked by removal of its file. See the [publication scope](../../README.md#intellectual-property-and-publication-scope).
 
