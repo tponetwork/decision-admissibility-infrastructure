@@ -26,7 +26,7 @@ The editorial work increasingly differentiated decision governance from monitori
 
 The Governance Continuity series examined changing authority, material conditions, risk, cybersecurity, intervention, accountability and organizational change. A prior approval does not establish permanent decision validity. The implications of material changes must be addressed before legitimate progression.
 
-This distinction reinforces the conceptual separation between decision governance and pre-execution admissibility.
+This distinction reinforces the conceptual separation between Decision Governance (upstream of admissibility) and Decision Admissibility (assessed before execution).
 
 ## 6. Management and economic consequences — September to November 2026
 
@@ -40,9 +40,11 @@ In November 2026, George-Adrian Caboc did not publish personally; the TPO/Mona e
 
 The recorded architectural genesis is AI BOS™ → ADMI™ → DAI.
 
-- **AI BOS™ — Autonomous Constitutional Decision Governance System:** evaluates Business Decisions and produces a governance determination (GO, CONDITIONAL GO or NO-GO).
-- **ADMI™ — Autonomous Constitutional Pre-Execution Admissibility System:** evaluates admissibility at the pre-execution boundary.
+- **AI BOS™ — Autonomous Constitutional Decision Governance System:** evaluates Business Decisions and produces a governance determination (GO, CONDITIONAL GO or NO-GO). Functional classification: Pre-Admissibility, in the broad sense of Decision Governance upstream of admissibility.
+- **ADMI™ — autonomous constitutional system for Decision Admissibility:** determines admissibility before execution. Functional classification: Admissibility.
 - **DAI — Decision Admissibility Infrastructure:** the infrastructure integrating these two autonomous constitutional systems while preserving their distinct responsibilities.
+
+Pre-Admissibility here describes the upstream functional position of Decision Governance; it is not a synonym for a specific technical readiness interface or for an admissibility determination. Pre-execution describes timing, not a separate functional classification. An AI BOS™ GO is not an ADMI™ admissibility determination or execution permission.
 
 A favorable governance determination is not automatic execution permission. Management retains legitimate decision authority and accountability. In the integrated architecture, applicable authorization and admissibility requirements remain distinct.
 
