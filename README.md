@@ -116,6 +116,18 @@ This repository provides the canonical conceptual description of Decision Admiss
 
 Implementation architecture, evaluation mechanisms, and system components are not included in this repository.
 
+## Intellectual Property and Publication Scope
+
+This repository is maintained as a public conceptual and historical reference. It is not a distribution channel for proprietary implementation materials.
+
+The MIT license file was removed from the default branch on 23 August 2026. This change does not revoke rights validly granted under the previous MIT license for material released under that license.
+
+No new general open-source license is granted by this notice. All rights in newly published original material are reserved to the respective rights holders, except where expressly granted, required by applicable law, or permitted under the applicable GitHub Terms of Service.
+
+Public availability does not imply access to or licensing of unpublished implementation materials.
+
+The author attribution and historical publication record are retained. The historical documentation should not be interpreted as a complete or current implementation specification.
+
 ## Citation
 
 Decision Admissibility Infrastructure  
