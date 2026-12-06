@@ -1,5 +1,17 @@
 # Decision Admissibility Infrastructure
 
+## Current conceptual classification — December 2026
+
+AI BOS™ is the autonomous constitutional system responsible for Decision Governance, functionally upstream of admissibility (Pre-Admissibility). ADMI™ is the autonomous constitutional system responsible for Decision Admissibility (Admissibility), assessed before execution. DAI integrates the two distinct systems.
+
+Pre-Admissibility here describes the upstream functional position of Decision Governance; it is not a synonym for a specific technical readiness interface or for an admissibility determination. Pre-execution describes timing, not a separate functional classification. An AI BOS™ GO is not an ADMI™ admissibility determination or execution permission.
+
+The systems retain distinct constitutional responsibilities. This conceptual description does not establish validated end-to-end runtime integration.
+
+## Historical conceptual description — March 2026
+
+The following original conceptual description is retained for historical provenance. It is not the current dual-system specification.
+
 Decision Admissibility Infrastructure describes a governance architecture designed to determine whether a decision may enter the execution path before any automated reasoning or operational action occurs.
 
 Most AI governance frameworks focus on monitoring, auditing, or evaluating system behavior after execution.
@@ -112,7 +124,7 @@ The original public conceptual diagram is retained below as a historical record.
 
 ## Governance evolution and historical record
 
-The current conceptual architecture distinguishes AI BOS™ — Autonomous Constitutional Decision Governance System and ADMI™ — Autonomous Constitutional Pre-Execution Admissibility System, integrated within DAI. This description does not establish validated end-to-end runtime integration.
+The current conceptual classification is Decision Governance (AI BOS™, upstream or Pre-Admissibility role) and Decision Admissibility (ADMI™, Admissibility role), integrated within DAI. See the [system overview](docs/architecture/system-overview.md) for the distinction between the current conceptual classification and the historical model.
 
 - [Governance history and editorial record](docs/history/README.md)
 - [Governance evolution](docs/history/governance-evolution.md)
