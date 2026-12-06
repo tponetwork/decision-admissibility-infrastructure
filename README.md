@@ -104,15 +104,24 @@ Its role is limited to determining whether a proposed decision may enter the exe
 As AI systems move from advisory roles to operational decision environments, governance must shift from descriptive oversight to structural execution control.
 
 Decision Admissibility Infrastructure represents one architectural approach to implementing that control boundary.
-## Architecture
+## Historical architecture — March 2026
 
-High-level architecture of the Decision Admissibility Infrastructure (DAI):
+The original public conceptual diagram is retained below as a historical record. It does not represent the current dual-system architecture.
 
-![DAI Architecture](IMG_7903.png)
+![Historical DAI conceptual architecture — March 2026](IMG_7903.png)
+
+## Governance evolution and historical record
+
+The current conceptual architecture distinguishes AI BOS™ — Autonomous Constitutional Decision Governance System and ADMI™ — Autonomous Constitutional Pre-Execution Admissibility System, integrated within DAI. This description does not establish validated end-to-end runtime integration.
+
+- [Governance history and editorial record](docs/history/README.md)
+- [Governance evolution](docs/history/governance-evolution.md)
+- [Architectural timeline](docs/history/architectural-timeline.md)
+- [Selected editorial record](docs/history/editorial-record.md)
 
 ## Status
 
-This repository provides the canonical conceptual description of Decision Admissibility Infrastructure.
+This repository preserves the original public conceptual description of Decision Admissibility Infrastructure and records its subsequent conceptual evolution. Historical material is not a current implementation specification.
 
 Implementation architecture, evaluation mechanisms, and system components are not included in this repository.
 
