@@ -8,6 +8,22 @@ Pre-Admissibility here describes the upstream functional position of Decision Go
 
 The systems retain distinct constitutional responsibilities. This conceptual description does not establish validated end-to-end runtime integration.
 
+## Current architecture and historical record
+
+![DAI conceptual responsibilities — December 2026](docs/diagrams/dai-december-2026.svg)
+
+- [AI BOS™ — Decision Governance](docs/architecture/ai-bos-overview.md)
+- [ADMI™ — Decision Admissibility](docs/architecture/admi-overview.md)
+- [DAI — Integration of distinct constitutional systems](docs/architecture/dai-integration.md)
+- [DGR — Decision Governance Review](docs/architecture/dgr-overview.md)
+- [Publication provenance — 90 dated LinkedIn references](docs/history/publication-index.md)
+- [Governance evolution and historical record](docs/history/README.md)
+- [Terminology and architectural evolution](docs/history/terminology-evolution.md)
+- [Intellectual and architectural debates](docs/history/intellectual-debates.md)
+- [Citation metadata](CITATION.cff)
+
+The historical record separates personal intellectual attribution to George-Adrian Caboc from the institutional TPO/Mona editorial stream. DGR presents the AI BOS™ determination to Management; it is not a constituent engine of DAI.
+
 ## Historical conceptual description — March 2026
 
 The following original conceptual description is retained for historical provenance. It is not the current dual-system specification.

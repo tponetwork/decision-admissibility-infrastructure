@@ -1,6 +1,6 @@
 # Selected Editorial Record — 2026
 
-This thematic selection documents the public discourse underlying TPO's governance work. It is based on archived editorial records and the author's collective confirmation of publication on 6 December 2026. Dates refer to approximate periods of editorial activity; individual LinkedIn publication dates and URLs are not asserted. Titles are retained as recovered, including historical terminology. This is not a complete list or evidence of technical implementation.
+This thematic selection documents the public discourse underlying TPO's governance work. It is based on archived editorial records and the author's collective confirmation of publication on 6 December 2026. Dates in this thematic record refer to approximate periods of editorial activity. A separate [personal publication index](publication-index.md) supplies platform-reported dates and URLs for 90 distinct posts; full content reconciliation remains incomplete. Titles are retained as recovered, including historical terminology. This is not a complete list or evidence of technical implementation.
 
 | Editorial theme | Representative publications | Relevance |
 |---|---|---|
@@ -36,6 +36,6 @@ The sequence is an editorial record, not a claim about exact publication dates o
 
 ## Editorial streams
 
-George-Adrian Caboc's architectural discourse and the TPO/Mona management-facing discourse are complementary. November 2026 publication activity belonged to the TPO/Mona stream, as confirmed by the author. A December return announcement, **I AM BACK. A NEW CHAPTER BEGINS.**, publicly reaffirmed the distinct responsibilities of AI BOS™, DGR, ADMI™ and DAI.
+George-Adrian Caboc's architectural discourse and the TPO/Mona management-facing discourse are complementary. The institutional TPO/Mona editorial stream continued during November 2026. The subsequently recovered personal-account export also records a post on 26 November 2026. The earlier categorical statement excluding all personal November publication activity is therefore withdrawn. The return-period announcement, **I AM BACK. A NEW CHAPTER BEGINS.**, reaffirmed the distinct responsibilities of AI BOS™, DGR, ADMI™ and DAI. The two editorial streams remain distinct.
 
-A complete publication-level bibliography remains subject to recovery of exact titles, dates, authorship, duplicate references and LinkedIn permalinks. Private source conversations and unpublished drafts are not included here.
+A complete publication-level bibliography remains subject to reconciliation of exact titles, full texts, account attribution and remaining references. Private source conversations and unpublished drafts are not included here.

@@ -4,6 +4,10 @@
 
 This document retrospectively organizes TPO's 2026 public governance discourse. The periods below describe editorial emphasis, not the dates on which individual systems were created. They do not establish that publications caused specific engineering changes.
 
+## 0. Early public Decision Governance discourse — January 2026
+
+The author's personal LinkedIn export reports publications dated 22 and 26 January 2026, with historical AI Business Operating System and Decision Governance terminology in their URLs. These references precede the March public GitHub record. They are reported publication evidence, not an assertion of exact system inception dates. See the [publication index](publication-index.md).
+
 ## 1. Structural refusal — February 2026
 
 Early publications addressed the difference between a proposed decision and a decision that may legitimately progress toward execution. A refusal that can be bypassed at the relevant boundary is not equivalent to structural control. The underlying question concerned authority, evidence, constraints and material consequences, rather than AI obedience alone.
@@ -34,7 +38,7 @@ The TPO editorial stream developed the management-facing distinction between a g
 
 DGR — Decision Governance Review presents the AI BOS™ determination to Management. It does not issue an independent verdict, replace Management or constitute an execution authorization. It is not a constituent engine of DAI.
 
-In November 2026, George-Adrian Caboc did not publish personally; the TPO/Mona editorial stream continued, according to the author's confirmation on 6 December.
+The TPO/Mona editorial stream continued during November 2026. The recovered personal-account export also records a publication dated 26 November 2026; no categorical claim about the absence of personal November publication activity is made.
 
 ## 7. Current conceptual architecture — December 2026
 

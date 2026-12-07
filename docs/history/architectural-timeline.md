@@ -12,6 +12,12 @@
 | 23 August 2026 | Removal of MIT license file | [b9240cc3](https://github.com/tponetwork/decision-admissibility-infrastructure/commit/b9240cc35838b5ea89c3b550b5621c3d6f31b16c) |
 | 6 December 2026 | Clarification of public publication scope and historical licensing | [2d6ae4c](https://github.com/tponetwork/decision-admissibility-infrastructure/commit/2d6ae4c07cbb9b706e182a572261c2a81022d894) |
 
+## Additional publication provenance — 7 December 2026
+
+The [personal LinkedIn publication index](publication-index.md) extends the reported public record back to 22 January 2026. Entries on 26 January and 14 February include Decision Governance terminology in their URLs. A DAI-specific LinkedIn reference is dated 11 March 2026.
+
+The index is derived from LinkedIn analytics exports, not independent review of every original text. Its dates are publication references, not internal creation dates. The public documentation has been expanded on 7 December to distinguish the current conceptual responsibilities, preserve terminology history, and provide citation metadata.
+
 ## Editorial and architectural history
 
 The order of conceptual genesis is recorded as AI BOS™ → ADMI™ → DAI. Exact internal inception dates are not asserted here. The March public documentation provides a dated record of the early DAI concept, not evidence that all subsequent system capabilities existed at that time.

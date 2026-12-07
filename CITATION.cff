@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you reference this public conceptual and historical documentation, please cite the author and repository, preferably with the relevant commit and access date."
+title: "Decision Admissibility Infrastructure — Public Conceptual and Historical Record"
+authors:
+  - family-names: Caboc
+    given-names: George-Adrian
+repository-code: "https://github.com/tponetwork/decision-admissibility-infrastructure"
+url: "https://github.com/tponetwork/decision-admissibility-infrastructure"
+preferred-citation:
+  type: report
+  title: "Decision Admissibility Infrastructure — Public Conceptual and Historical Record"
+  authors:
+    - family-names: Caboc
+      given-names: George-Adrian
+  year: 2026
+  url: "https://github.com/tponetwork/decision-admissibility-infrastructure"

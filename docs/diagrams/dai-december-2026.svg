@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" role="img" aria-labelledby="title desc">
+<title id="title">DAI — Decision Admissibility Infrastructure</title>
+<desc id="desc">DAI integrates AI BOS and ADMI as distinct autonomous constitutional systems. DGR is outside DAI and presents the AI BOS determination to Management. Conceptual responsibilities, not implementation flow.</desc>
+<rect width="1000" height="650" rx="18" fill="#f3f6fa"/>
+<rect x="36" y="25" width="928" height="360" rx="18" fill="#ffffff" stroke="#1b3555" stroke-width="2"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<text x="500" y="77" font-size="35" font-weight="700" fill="#142d49">DAI</text>
+<text x="500" y="108" font-size="21" fill="#294865">Decision Admissibility Infrastructure</text>
+<text x="500" y="135" font-size="15" fill="#455b70">Integration of two distinct autonomous constitutional systems</text>
+<rect x="65" y="160" width="420" height="195" rx="13" fill="#173c65"/>
+<rect x="515" y="160" width="420" height="195" rx="13" fill="#14615c"/>
+<g fill="#ffffff">
+<text x="275" y="204" font-size="32" font-weight="700">AI BOS™</text>
+<text x="275" y="234" font-size="17">Autonomous Constitutional System</text>
+<path d="M92 250 H458" stroke="#91afc8"/>
+<text x="275" y="282" font-size="21" font-weight="700">DECISION GOVERNANCE</text>
+<text x="275" y="311" font-size="18">Pre-Admissibility</text>
+<text x="275" y="334" font-size="13">Broad upstream functional classification</text>
+<text x="725" y="204" font-size="32" font-weight="700">ADMI™</text>
+<text x="725" y="234" font-size="17">Autonomous Constitutional System</text>
+<path d="M542 250 H908" stroke="#9bc7c3"/>
+<text x="725" y="282" font-size="21" font-weight="700">DECISION ADMISSIBILITY</text>
+<text x="725" y="311" font-size="18">Admissibility</text>
+<text x="725" y="334" font-size="13">Assessed before execution</text>
+</g>
+<path d="M275 355 V427" fill="none" stroke="#45627e" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="65" y="427" width="420" height="125" rx="12" fill="#ffffff" stroke="#53708a" stroke-width="2"/>
+<text x="275" y="461" font-size="25" font-weight="700" fill="#142d49">DGR</text>
+<text x="275" y="485" font-size="17" fill="#294865">Decision Governance Review</text>
+<text x="275" y="509" font-size="15" fill="#455b70">Presents AI BOS™ determination to Management</text>
+<text x="275" y="532" font-size="13" fill="#455b70">Outside DAI · No independent verdict</text>
+<rect x="515" y="427" width="420" height="125" rx="12" fill="#ffffff" stroke="#53708a" stroke-width="2"/>
+<text x="725" y="465" font-size="22" font-weight="700" fill="#142d49">MANAGEMENT</text>
+<text x="725" y="495" font-size="16" fill="#455b70">Retains legitimate decision authority</text>
+<text x="725" y="520" font-size="16" fill="#455b70">and accountability</text>
+<path d="M485 489 H510" stroke="#45627e" stroke-width="2" fill="none"/>
+<path d="M504 483 L510 489 L504 495" stroke="#45627e" stroke-width="2" fill="none"/>
+<text x="500" y="591" font-size="16" font-weight="700" fill="#142d49">A governance determination is not automatic execution permission.</text>
+<text x="500" y="618" font-size="14" fill="#455b70">Conceptual responsibilities only · Not a runtime or implementation diagram · December 2026</text>
+</g>
+</svg>

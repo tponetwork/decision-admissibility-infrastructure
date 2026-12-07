@@ -8,6 +8,10 @@ Pre-Admissibility here describes the upstream functional position of Decision Go
 
 DGR — Decision Governance Review presents the AI BOS™ governance determination to Management. It does not issue an independent verdict or grant execution permission. The current conceptual description does not assert validated end-to-end runtime integration.
 
+![Current conceptual responsibilities](../diagrams/dai-december-2026.svg)
+
+Further reading: [AI BOS™](ai-bos-overview.md), [ADMI™](admi-overview.md), [DAI](dai-integration.md), [DGR](dgr-overview.md).
+
 ## Historical conceptual control path — March 2026
 
 The original description below is preserved as a historical record, not a current implementation specification.
