@@ -92,7 +92,7 @@ The dates establish the reported public publication record, not internal inventi
 | 2026-08-20 | [7496200840270204928](https://www.linkedin.com/posts/george-adrian-caboc-527a7436b_aigovernance-decisiongovernance-enterpriseai-share-7496200840270204928-n5Jq) |
 | 2026-08-20 | [7496202280304701440](https://www.linkedin.com/posts/george-adrian-caboc-527a7436b_aigovernance-decisiongovernance-enterpriseai-share-7496202280304701440-MLs4) |
 | 2026-09-09 | [7503345126203850752](https://www.linkedin.com/posts/george-adrian-caboc-527a7436b_aigovernance-decisiongovernance-enterpriseai-share-7503345126203850752-5nN_) |
-| 2026-09-10 | [7503867803964298624](https://www.linkedin.com/posts/george-adrian-caboc-527a7436b_aigovernance-decisiongovernance-enterpriseai-share-7503867803964298624-GXaM) |
+| 2026-09-10 | [7503867803964293120](https://www.linkedin.com/posts/george-adrian-caboc-527a7436b_aigovernance-decisiongovernance-enterpriseai-share-7503867803964293120-GXaM) |
 | 2026-09-14 | [7505192715907817474](https://www.linkedin.com/posts/george-adrian-caboc-527a7436b_aigovernance-decisiongovernance-enterpriseai-share-7505192715907817474-1FMO) |
 | 2026-09-22 | [7508170226597867520](https://www.linkedin.com/posts/george-adrian-caboc-527a7436b_decisiongovernancereview-decisiongovernance-share-7508170226597867520-kLsy) |
 | 2026-11-26 | [7531497110039388160](https://www.linkedin.com/posts/george-adrian-caboc-527a7436b_decisiongovernance-decisionadmissibility-share-7531497110039388160-HB5g) |
